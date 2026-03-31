@@ -5,12 +5,8 @@ spring:
       enabled: true
 
   mongodb:
-    host: localhost
-    port: 13500
-    database: eca
-    username: root
-    password: mongodb
-    authentication-database: admin
+    uri: mongodb://root:iCU-YLoeJufEWDHIsdYNWD2yhid5qtiE4qZ79PMN1U2pnwmN@9f1fa312-a0cd-4c53-9ea1-03bb85c2ac81.asia-southeast1.firestore.goog:443/db-capstone?loadBalanced=true&tls=true&authMechanism=SCRAM-SHA-256&retryWrites=false
+
 
 server:
   port: 0
